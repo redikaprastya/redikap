@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../config/koneksi.php'; require_login(); if(is_admin()){header('Location: /ecommerce-sekolah/admin/dashboard.php');exit;}
